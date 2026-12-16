@@ -1,0 +1,16 @@
+[project]
+name = "ai-engineering-journey"
+version = "0.1.0"
+description = "Hands-on AI engineering exercises"
+readme = "README.md"
+authors = [
+    { name = "Kevin Remoué", email = "kevin.remoue@gmail.com" }
+]
+requires-python = ">=3.15"
+dependencies = [
+    "jupyterlab>=4.7.0",
+    "matplotlib>=3.11.2",
+    "numpy>=2.5.5",
+    "torch>=2.15.0",
+    "torchvision>=0.29.2",
+]

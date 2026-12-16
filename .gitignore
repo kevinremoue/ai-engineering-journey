@@ -1,0 +1,17 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv
+
+# Local IDE settings
+/.openidea/
+
+# Jupyter checkpoints and downloaded MNIST data
+.ipynb_checkpoints/
+/step_1/data/MNIST/
